@@ -1,5 +1,5 @@
-OFFLINE-PHASE VALIDATION for Iasta-4/5 (matrix family iasta4, r = 3 Theta-transforms)
-Goal: validate ONE claim of the paper's offline phase (Subsec. 3.1 / 3.3.1):
+OFFLINE-PHASE VALIDATION for Iasta-4/5 (matrix family iasta4, r = 3 Theta-transforms)\\
+Goal: validate ONE claim of the paper's offline phase:
       A target final-affine-layer matrix  M_d  taken from the FAVOURABLE set
       (its Theta-part consists of r DISTINCT Theta-transformations) is induced by
       a random nonce with probability
