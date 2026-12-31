@@ -1,4 +1,4 @@
-# Experimental Validation of the Offline and Online Phases of an Attack on IASTA-4/5
+# Experimental Validation of the Offline and Online Phases of Our Attack on IASTA-4/5
 This repository contains two C programs for the experimental validation of the offline and online phases of the IASTA-4/5 attack model on a scaled-down instance of the IASTA-4/5 family.
 
 ### `offline_validate.c` — nonce-search experiment
