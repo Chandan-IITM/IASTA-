@@ -5,7 +5,7 @@ This repository contains two C programs for the experimental validation of the o
 
 The offline program searches nonce values until the nonce-derived final affine-layer matrix matches a selected target matrix. It records the number of nonce/XOF evaluations required for each successful trial and compares the observed search cost with the theoretical estimate used by the model.
 
-### `online_validate.c` — extended online rank experiment
+### `online_validate.c` — online rank experiment
 
 The online program constructs the coefficient matrix `W` for the extended online-phase linearized system over the finite field `F_65537`. It computes the rank of `W` for each sampled instance and checks whether it reaches the claimed value
 
