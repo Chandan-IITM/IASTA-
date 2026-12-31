@@ -7,7 +7,7 @@ The offline program searches nonce values until the nonce-derived final affine-l
 
 ### `online_validate.c` — online rank experiment
 
-The online program constructs the coefficient matrix `W` for the extended online-phase linearized system over the finite field `F_65537`. It computes the rank of `W` for each sampled instance and checks whether it reaches the claimed value
+The online program constructs the coefficient matrix `W` for the double-stripping attack online-phase linearized system over the finite field `F_65537`. It computes the rank of `W` for each sampled instance and checks whether it reaches the claimed value
 
 `N_M^Ext = C(4n - 2, 2) - 1`.
 
